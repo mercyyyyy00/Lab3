@@ -28,3 +28,19 @@ def test_bubble_sort_invalid():
     result = Lab3.bubble_sort(input_arr, 3)
 
     assert (result == [])
+def test_bubble_sort_too_many():
+    result = []
+    input_arr = [64, 34, 25, 12, 22, 11, 90, 66, 77, 33]
+    expected_result=1
+    result = Lab3.bubble_sort(input_arr, Lab3.SORT_ASCENDING)
+    assert (result == expected_result)
+def test_bubble_sort_empty():
+    input_arr = []
+    expected_result=0
+    result = Lab3.bubble_sort(input_arr, Lab3.SORT_ASCENDING)
+    assert (result == expected_result)
+def test_bubble_sort_non_integer():
+    input_arr = [64, 34, 25.6, 12, 22, 11, 90]
+    expected_result=2
+    result = Lab3.bubble_sort(input_arr, Lab3.SORT_ASCENDING)
+    assert (result == expected_result)
